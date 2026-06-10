@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="T9 Edge electric trimmer for men — premium grooming, precision shaving, long battery life, and skin-safe performance at an affordable price." />
+  <meta name="keywords" content="best trimmer for men, T9 trimmer, beard grooming kit, electric trimmer, premium men's trimmer" />
+  <title>T9 Edge | Premium Electric Trimmer for Men</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    :root {
+      --bg: #05070f;
+      --surface: rgba(10, 15, 27, 0.94);
+      --text: #f8f9ff;
+      --muted: #96a3b8;
+      --primary: #f8b84c;
+      --shadow: 0 35px 90px rgba(0, 0, 0, 0.35);
+      --radius: 1.5rem;
+      --success: #9fe870;
+      --danger: #ff7b7b;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(100, 213, 255, 0.14), transparent 25%),
+        radial-gradient(circle at bottom right, rgba(248, 184, 76, 0.12), transparent 20%),
+        linear-gradient(180deg, #090b16 0%, #05070f 100%);
+    }
+
+    img { max-width: 100%; display: block; }
+
+    a { color: inherit; text-decoration: none; }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+      border: none;
+      outline: none;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      width: 100%;
+      padding: 1rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      background: rgba(5, 7, 15, 0.94);
+      border-bottom: 1px solid rgba(255, 216, 155, 0.08);
+      backdrop-filter: blur(16px);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .brand-mark {
+      width: 3rem;
+      height: 3rem;
+      border-radius: 1rem;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #f8b84c, #ffd481);
+      color: #0f172a;
+      font-weight: 800;
+    }
+
+    .brand strong {
+      display: block;
+      font-size: 1.05rem;
+    }
+
+    .brand span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .site-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      align-items: center;
+    }
+
+    .site-nav a {
+      padding: 0.75rem 1rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.03);
+      transition: transform 180ms ease, background 180ms ease;
+    }
+
+    .site-nav a:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-btn {
+      padding: 0.95rem 1.4rem;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #f8b84c, #ffdf96);
+      color: #080b12;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    main {
+      width: min(1200px, 100%);
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+      display: grid;
+      gap: 2rem;
+    }
+
+    .hero {
+      display: grid;
+      gap: 2rem;
+      padding: 2.5rem 2rem;
+      border-radius: var(--radius);
+      background: rgba(13, 18, 35, 0.95);
+      border: 1px solid rgba(255, 216, 155, 0.1);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-copy { max-width: 42rem; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.55rem 0.95rem;
+      border-radius: 999px;
+      background: rgba(248, 184, 76, 0.12);
+      color: #f8b84c;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    .hero h1 {
+      margin: 1.1rem 0 1.2rem;
+      font-size: clamp(2.5rem, 5vw, 4.3rem);
+      line-height: 1.02;
+    }
+
+    .hero p {
+      margin: 0 0 1.75rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.8;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      padding: 1rem 1.6rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 180ms ease, background 180ms ease;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #f8b84c, #ffd481);
+      color: #071018;
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: #eef2ff;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1.75rem;
+      color: var(--muted);
+    }
+
+    .trust-row span {
+      padding: 0.8rem 1rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      font-size: 0.95rem;
+    }
+
+    .hero-visual { display: grid; place-items: center; }
+
+    .visual-card {
+      position: relative;
+      width: min(540px, 100%);
+      border-radius: 2rem;
+      overflow: hidden;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+    }
+
+    .visual-highlight {
+      position: absolute;
+      top: -20%;
+      right: -20%;
+      width: 44%;
+      height: 160%;
+      background: radial-gradient(circle, rgba(248, 184, 76, 0.35), transparent 55%);
+      filter: blur(40px);
+    }
+
+    .visual-card img,
+    .gallery-image {
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .section { padding: 2rem 2rem 0; }
+
+    .intro-grid {
+      display: grid;
+      gap: 1.75rem;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      padding: 1.5rem;
+      border-radius: 1.5rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 216, 155, 0.08);
+    }
+
+    .hero-pill span {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .hero-pill strong {
+      font-size: 1.25rem;
+      line-height: 1.4;
+    }
+
+    .detail-grid { display: grid; gap: 1.5rem; }
+
+    .price-block {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      margin-bottom: 1.35rem;
+    }
+
+    .price-old {
+      color: var(--muted);
+      text-decoration: line-through;
+    }
+
+    .price-new {
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: #f8b84c;
+    }
+
+    .stock-pill {
+      padding: 0.55rem 0.9rem;
+      border-radius: 999px;
+      background: rgba(248, 184, 76, 0.12);
+      color: #f8b84c;
+      font-weight: 700;
+    }
+
+    .section-copy {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+      max-width: 42rem;
+      line-height: 1.75;
+    }
+
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .feature-list li {
+      padding-left: 1.4rem;
+      position: relative;
+      color: #eef2ff;
+    }
+
+    .feature-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #f8b84c;
+      font-size: 1.4rem;
+      line-height: 1;
+      top: 0.1rem;
+    }
+
+    .product-card-large {
+      display: grid;
+      gap: 1.25rem;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 1.75rem;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .product-card-large img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      aspect-ratio: 4 / 3;
+    }
+
+    .product-overview { padding: 1.5rem; }
+
+    .product-overview span {
+      display: block;
+      color: #f8b84c;
+      font-weight: 700;
+      margin-bottom: 0.8rem;
+    }
+
+    .product-overview p {
+      color: var(--muted);
+      line-height: 1.7;
+      margin: 0 0 1.5rem;
+    }
+
+    .features {
+      display: grid;
+      gap: 1.25rem;
+      margin: 1.5rem 0 2rem;
+    }
+
+    .features article {
+      padding: 1.5rem;
+      border-radius: 1.5rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .features strong {
+      display: block;
+      margin-bottom: 0.9rem;
+      font-size: 1.05rem;
+    }
+
+    .compare-table {
+      display: grid;
+      grid-template-columns: minmax(150px, 1fr) repeat(2, minmax(150px, 1fr));
+      gap: 1px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 1.5rem;
+      overflow: hidden;
+      margin-top: 1.25rem;
+    }
+
+    .compare-table > div {
+      padding: 1.25rem 1.4rem;
+      background: rgba(10, 15, 27, 0.95);
+    }
+
+    .compare-header {
+      background: rgba(248, 184, 76, 0.08);
+      color: #f8b84c;
+      font-weight: 700;
+    }
+
+    .compare-table > div:nth-child(2),
+    .compare-table > div:nth-child(3) {
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 0 1.5rem 0;
+    }
+
+    .section-header span {
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.8rem;
+    }
+
+    .section-header h2 {
+      margin: 0.3rem 0 0;
+    }
+
+    .rating-pill {
+      display: inline-flex;
+      padding: 0.7rem 1rem;
+      border-radius: 999px;
+      background: rgba(248, 184, 76, 0.14);
+      color: #f8b84c;
+      font-weight: 700;
+    }
+
+    .review-grid {
+      display: grid;
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+      padding: 0 1.5rem 0;
+    }
+
+    .review-grid article {
+      padding: 1.5rem;
+      border-radius: 1.5rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .review-grid strong {
+      display: block;
+      margin-bottom: 0.8rem;
+    }
+
+    .review-grid span {
+      display: block;
+      margin-top: 1rem;
+      color: var(--muted);
+    }
+
+    .visual-trio {
+      display: grid;
+      gap: 1rem;
+      margin: 1.5rem 1.5rem 2rem;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .gallery-image {
+      min-height: 220px;
+      border-radius: 1.5rem;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 1rem;
+      padding: 1.5rem;
+    }
+
+    .faq-item {
+      width: 100%;
+      text-align: left;
+      padding: 1.25rem 1.5rem;
+      border-radius: 1.5rem;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      cursor: pointer;
+      transition: background 180ms ease;
+    }
+
+    .faq-item:hover,
+    .faq-item.active {
+      background: rgba(248, 184, 76, 0.08);
+    }
+
+    .faq-item span {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+    }
+
+    .faq-item p {
+      margin: 0;
+      color: var(--muted);
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 200ms ease;
+    }
+
+    .faq-item.active p {
+      max-height: 10rem;
+    }
+
+    .order-section { padding-bottom: 2rem; }
+
+    .order-wrapper {
+      display: grid;
+      gap: 1.5rem;
+      padding: 2rem;
+      border-radius: 1.75rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .order-copy p {
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .order-form { display: grid; gap: 1.5rem; }
+
+    .form-grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .form-group {
+      display: grid;
+      gap: 0.55rem;
+    }
+
+    .form-group label { font-weight: 600; }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.95rem 1rem;
+      border-radius: 1rem;
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .form-group textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .full-width { grid-column: 1 / -1; }
+
+    .order-summary {
+      display: grid;
+      gap: 0.65rem;
+      padding: 1.25rem;
+      border-radius: 1rem;
+      background: rgba(248, 184, 76, 0.06);
+      border: 1px solid rgba(248, 184, 76, 0.12);
+    }
+
+    .order-summary p { margin: 0; }
+
+    .summary-total {
+      margin-top: 0.5rem !important;
+      font-size: 1.1rem;
+      color: #f8b84c;
+    }
+
+    .submit-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .submit-row .btn {
+      flex: 1 1 220px;
+    }
+
+    .form-note {
+      margin: 0;
+      font-weight: 600;
+      min-height: 1.5rem;
+    }
+
+    .form-note.success { color: var(--success); }
+
+    .form-note.error { color: var(--danger); }
+
+    footer {
+      width: min(1200px, 100%);
+      margin: 0 auto 2rem;
+      padding: 1rem 1rem;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    @media (min-width: 900px) {
+      main {
+        gap: 2.5rem;
+        padding: 2rem 2rem 3rem;
+      }
+
+      .hero {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+      }
+
+      .hero-visual { justify-self: end; }
+
+      .intro-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+      }
+
+      .features,
+      .review-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 768px) {
+      .site-nav { order: 3; }
+
+      .visual-trio,
+      .review-grid,
+      .features,
+      .compare-table,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero { padding: 2rem 1.25rem; }
+
+      .section { padding: 1.5rem 1.25rem 0; }
+
+      .product-overview { padding: 1.25rem; }
+
+      .hero-actions,
+      .submit-row {
+        flex-direction: column;
+      }
+
+      .site-header { padding: 1rem; }
+    }
+
+    @media (max-width: 560px) {
+      .site-header { justify-content: center; }
+
+      .brand { justify-content: center; }
+
+      .nav-btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#hero">
+      <span class="brand-mark">T9</span>
+      <div>
+        <strong>T9 Edge</strong>
+        <span>Precision Grooming</span>
+      </div>
+    </a>
+
+    <nav class="site-nav">
+      <a href="#hero">Home</a>
+      <a href="#product-detail">Trimmer</a>
+      <a href="#features">Features</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#order-form">Order</a>
+    </nav>
+
+    <a class="nav-btn" href="#order-form">Buy Now</a>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Premium & Affordable</span>
+        <h1>Precision grooming. Confidence. Power.</h1>
+        <p>
+          Cut sharper, look cleaner, and own every room with the T9 Edge electric trimmer —
+          engineered for men who want effortless performance without the premium price tag.
+        </p>
+        <div class="hero-actions">
+          <a href="#order-form" class="btn btn-primary">Buy Now</a>
+          <a href="#features" class="btn btn-secondary">Why T9?</a>
+        </div>
+        <div class="trust-row">
+          <span>4.9/5 ★★★★★</span>
+          <span>Free 2-day shipping</span>
+          <span>30-day warranty</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-card">
+          <div class="visual-highlight"></div>
+          <img
+            id="hero-product-image"
+            src="https://images.unsplash.com/photo-1598188301165-7d2e5ed45c3a?auto=format&fit=crop&w=900&q=80"
+            alt="T9 Edge premium electric trimmer on dark background"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-grid" id="product-detail">
+      <div class="hero-pill">
+        <span>Featured flagship trimmer</span>
+        <strong id="product-hero-title">T9 Edge | The premium grooming tool for every man</strong>
+      </div>
+
+      <div class="detail-grid">
+        <div>
+          <div class="price-block">
+            <span class="price-old" id="product-old-price">Was $40</span>
+            <span class="price-new" id="product-price">$19.99</span>
+            <span class="stock-pill" id="product-stock">Only 18 left</span>
+          </div>
+
+          <p class="section-copy" id="product-description">
+            The T9 Edge delivers a pro-level trim with premium blades, skin-safe comfort,
+            and 120-minute battery life for sharp, effortless grooming.
+          </p>
+
+          <ul class="feature-list">
+            <li>Precision razor tips for sharp beard lines</li>
+            <li>120-minute runtime with fast charge</li>
+            <li>Skin-safe design for irritation-free grooming</li>
+            <li>Compact form for travel and gym bags</li>
+          </ul>
+        </div>
+
+        <div class="product-card-large">
+          <img
+            id="detail-product-image"
+            src="https://images.unsplash.com/photo-1600180758895-2901a065272f?auto=format&fit=crop&w=900&q=80"
+            alt="T9 Edge trimmer close-up on a grooming station"
+          />
+          <div class="product-overview">
+            <span>Level up your routine</span>
+            <p>
+              Built for men who demand clean edges, fast results, and a premium finish
+              without overspending.
+            </p>
+            <a class="btn btn-primary" href="#order-form">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <h2>Why T9 Edge beats every cheap trimmer</h2>
+      <div class="features">
+        <article>
+          <strong>Sharp performance</strong>
+          <p>Premium blades cut closer with smoother strokes, so you get crisp lines every time.</p>
+        </article>
+        <article>
+          <strong>Long-lasting power</strong>
+          <p>120 minutes of runtime means no mid-routine charging panic.</p>
+        </article>
+        <article>
+          <strong>Skin-safe design</strong>
+          <p>Rounded guards and stable speed protect skin from irritation and razor burn.</p>
+        </article>
+        <article>
+          <strong>Portable strength</strong>
+          <p>Compact, sturdy, and lightweight for travel, gym bags, and on-the-go touchups.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Compare T9 Edge vs cheap trimmers</h2>
+      <div class="compare-table">
+        <div class="compare-header"></div>
+        <div class="compare-header">T9 Edge</div>
+        <div class="compare-header">Cheap Trimmers</div>
+
+        <div>Blade quality</div>
+        <div>Laser-cut steel</div>
+        <div>Blunt or rough</div>
+
+        <div>Battery life</div>
+        <div>120 minutes</div>
+        <div>30–45 minutes</div>
+
+        <div>Skin safety</div>
+        <div>Gentle glide</div>
+        <div>Prone to irritation</div>
+
+        <div>Warranty</div>
+        <div>30-day coverage</div>
+        <div>Limited or none</div>
+
+        <div>Design</div>
+        <div>Modern metal finish</div>
+        <div>Plastic and cheap</div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="section-header">
+        <div>
+          <span>Social proof</span>
+          <h2>Trusted by men who demand precision</h2>
+        </div>
+        <span class="rating-pill">4.9 / 5</span>
+      </div>
+
+      <div class="review-grid">
+        <article>
+          <strong>“Best trimmer I’ve owned.”</strong>
+          <p>“Sharp, quiet, and the charge lasts forever. I use it every morning.”</p>
+          <span>— Alex, 24</span>
+        </article>
+        <article>
+          <strong>“My face looks cleaner.”</strong>
+          <p>“No more red patches after trimming. The skin-safe design is legit.”</p>
+          <span>— Jordan, 31</span>
+        </article>
+        <article>
+          <strong>“Feels like a premium tool.”</strong>
+          <p>“Worth every penny. Sleek, heavy, and solid — not a toy.”</p>
+          <span>— Malik, 28</span>
+        </article>
+      </div>
+
+      <div class="visual-trio">
+        <img
+          class="gallery-image"
+          src="https://images.unsplash.com/photo-1598188301165-7d2e5ed45c3a?auto=format&fit=crop&w=600&q=80"
+          alt="Electric trimmer front view on table"
+        />
+        <img
+          class="gallery-image"
+          src="https://images.unsplash.com/photo-1600180758895-2901a065272f?auto=format&fit=crop&w=600&q=80"
+          alt="Close-up of T9 Edge style trimmer"
+        />
+        <img
+          class="gallery-image"
+          src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80"
+          alt="Man using electric trimmer in bathroom"
+        />
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <h2>Common questions</h2>
+      <div class="faq-list">
+        <button class="faq-item active" type="button">
+          <span>How long does the battery last?</span>
+          <p>Up to 120 minutes of trimming on a single charge, with a fast 30-minute top-up option.</p>
+        </button>
+        <button class="faq-item" type="button">
+          <span>Is it safe for sensitive skin?</span>
+          <p>Yes. The T9 Edge uses rounded guard technology and stable motor speed to reduce irritation.</p>
+        </button>
+        <button class="faq-item" type="button">
+          <span>Does it come with a warranty?</span>
+          <p>Yes. Every unit has a 30-day warranty and 24/7 support for peace of mind.</p>
+        </button>
+        <button class="faq-item" type="button">
+          <span>Can I pay with cash on delivery?</span>
+          <p>Absolutely. We support secure payment and cash on delivery for your convenience.</p>
+        </button>
+      </div>
+    </section>
+
+    <section class="section order-section" id="order-form">
+      <div class="order-wrapper">
+        <div class="order-copy">
+          <span class="eyebrow">Place Your Order</span>
+          <h2>Buy T9 Edge in a few quick steps</h2>
+          <p>
+            Fill in your details and submit the form. Your order will be sent securely
+            via Formspree to our email, and we will contact you to confirm delivery.
+          </p>
+        </div>
+
+        <!-- Formspree integrated form -->
+        <!-- Replace YOUR_FORM_ID with your actual Formspree ID -->
+        <form class="order-form" id="buy-form" method="POST" action="https://formspree.io/f/xqeolbkk">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required />
+            </div>
+
+            <div class="form-group">
+              <label for="address">Delivery Address</label>
+              <input type="text" id="address" name="address" placeholder="Enter your delivery address" required />
+            </div>
+
+            <div class="form-group">
+              <label for="quantity">Quantity</label>
+              <select id="quantity" name="quantity" required>
+                <option value="1">1 piece</option>
+                <option value="2">2 pieces</option>
+                <option value="3">3 pieces</option>
+                <option value="4">4 pieces</option>
+                <option value="5">5 pieces</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="color">Color</label>
+              <select id="color" name="color" required>
+                <option value="gold">Gold</option>
+                <option value="black">Black</option>
+                <option value="silver">Silver</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="delivery">Delivery Option</label>
+              <select id="delivery" name="delivery" required>
+                <option value="standard">Standard Delivery</option>
+                <option value="express">Express Delivery</option>
+                <option value="cash-on-delivery">Cash on Delivery</option>
+              </select>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="notes">Order Notes</label>
+              <textarea id="notes" name="notes" placeholder="Optional notes about your order"></textarea>
+            </div>
+          </div>
+
+          <div class="order-summary">
+            <p><strong>Product:</strong> <span id="summary-product">T9 Edge</span></p>
+            <p><strong>Unit Price:</strong> <span id="summary-unit-price">$19.99</span></p>
+            <p><strong>Quantity:</strong> <span id="summary-quantity">1</span></p>
+            <p><strong>Color:</strong> <span id="summary-color">Gold</span></p>
+            <p><strong>Delivery:</strong> <span id="summary-delivery">Standard Delivery</span></p>
+            <p class="summary-total"><strong>Total:</strong> <span id="summary-total">$19.99</span></p>
+          </div>
+
+          <div class="submit-row">
+            <button type="submit" class="btn btn-primary">Place Order</button>
+          </div>
+
+          <p class="form-note" id="form-message"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 T9 Edge. All rights reserved.
+  </footer>
+
+  <script>
+    const PRODUCT = {
+      name: 'T9 Edge',
+      price: 19.99,
+      oldPrice: 40,
+      stock: 18
+    };
+
+    function updateProductUI() {
+      const productPrice = document.getElementById('product-price');
+      const productOldPrice = document.getElementById('product-old-price');
+      const productStock = document.getElementById('product-stock');
+      const productDescription = document.getElementById('product-description');
+      const productHeroTitle = document.getElementById('product-hero-title');
+      const summaryProduct = document.getElementById('summary-product');
+      const summaryUnitPrice = document.getElementById('summary-unit-price');
+
+      if (productPrice) productPrice.textContent = `$${PRODUCT.price.toFixed(2)}`;
+      if (productOldPrice) productOldPrice.textContent = `Was $${PRODUCT.oldPrice}`;
+      if (productStock) productStock.textContent = `Only ${PRODUCT.stock} left`;
+      if (productDescription) {
+        productDescription.textContent =
+          'The T9 Edge delivers a pro-level trim with premium blades, skin-safe comfort, and 120-minute battery life for sharp, effortless grooming.';
+      }
+      if (productHeroTitle) productHeroTitle.textContent = `${PRODUCT.name} | The premium grooming tool for every man`;
+      if (summaryProduct) summaryProduct.textContent = PRODUCT.name;
+      if (summaryUnitPrice) summaryUnitPrice.textContent = `$${PRODUCT.price.toFixed(2)}`;
+
+      updateOrderSummary();
+    }
+
+    function getDeliveryFee(delivery) {
+      const deliveryPrices = {
+        standard: 0,
+        express: 4.99,
+        'cash-on-delivery': 2.5
+      };
+      return deliveryPrices[delivery] || 0;
+    }
+
+    function getDeliveryLabel(delivery) {
+      const map = {
+        standard: 'Standard Delivery',
+        express: 'Express Delivery',
+        'cash-on-delivery': 'Cash on Delivery'
+      };
+      return map[delivery] || delivery;
+    }
+
+    function capitalize(value) {
+      if (!value) return '';
+      return value.charAt(0).toUpperCase() + value.slice(1);
+    }
+
+    function updateOrderSummary() {
+      const quantity = parseInt(document.getElementById('quantity')?.value || '1', 10);
+      const color = document.getElementById('color')?.value || 'gold';
+      const delivery = document.getElementById('delivery')?.value || 'standard';
+
+      const summaryQuantity = document.getElementById('summary-quantity');
+      const summaryColor = document.getElementById('summary-color');
+      const summaryDelivery = document.getElementById('summary-delivery');
+      const summaryTotal = document.getElementById('summary-total');
+
+      const total = PRODUCT.price * quantity + getDeliveryFee(delivery);
+
+      if (summaryQuantity) summaryQuantity.textContent = quantity;
+      if (summaryColor) summaryColor.textContent = capitalize(color);
+      if (summaryDelivery) summaryDelivery.textContent = getDeliveryLabel(delivery);
+      if (summaryTotal) summaryTotal.textContent = `$${total.toFixed(2)}`;
+    }
+
+    function setupOrderForm() {
+      const quantity = document.getElementById('quantity');
+      const color = document.getElementById('color');
+      const delivery = document.getElementById('delivery');
+
+      [quantity, color, delivery].forEach((field) => {
+        field?.addEventListener('change', updateOrderSummary);
+      });
+
+      const form = document.getElementById('buy-form');
+      const formMessage = document.getElementById('form-message');
+
+      if (form) {
+        form.addEventListener('submit', () => {
+          if (formMessage) {
+            formMessage.textContent = 'Submitting your order...';
+            formMessage.className = 'form-note success';
+          }
+        });
+      }
+    }
+
+    function setupFaq() {
+      const faqItems = document.querySelectorAll('.faq-item');
+
+      faqItems.forEach((item) => {
+        item.addEventListener('click', () => {
+          faqItems.forEach((faq) => {
+            if (faq !== item) faq.classList.remove('active');
+          });
+          item.classList.toggle('active');
+        });
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      updateProductUI();
+      setupOrderForm();
+      setupFaq();
+    });
+  </script>
+</body>
+</html>
